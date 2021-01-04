@@ -4,7 +4,7 @@ Ages of Life GUI Library, later called AGL is project's GUI library inspired by 
 
 ## Components
 
-- [Base](AGL-Base)
+- [Base](AGL---Base)
 - builtins
 - Block
 - EventHandler
