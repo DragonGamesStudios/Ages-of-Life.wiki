@@ -1,1 +1,6 @@
-Welcome to the Ages-of-Life wiki!
+Wiki components:
+
+- AGL Documentation
+- ART Documentation
+- Prototype Documentation
+- Modding API Documentation
